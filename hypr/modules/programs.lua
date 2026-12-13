@@ -1,5 +1,6 @@
 return {
     terminal = "kitty",
     fileManager = "luciole",
-    menu = "hyprlauncher",
+    browser = "firefox",
+    menu = "noctalia msg panel-toggle launcher",
 }

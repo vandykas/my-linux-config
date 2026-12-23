@@ -1,0 +1,13 @@
+-- 7: Vertikal (jendela dari bawah, workspace naik-turun)
+hl.curve("vert",        { type = "spring", mass = 1, stiffness = 350, dampening = 32 })
+hl.curve("vert_accel",  { type = "bezier", points = { {0.3, 0}, {0.8, 0.15} } })
+hl.curve("vert_fade",   { type = "bezier", points = { {0.33, 1}, {0.68, 1} } })
+
+hl.animation({ leaf = "windows",          enabled = true, speed = 5, spring = "vert" })
+hl.animation({ leaf = "windowsIn",        enabled = true, speed = 5, spring = "vert",       style = "slide bottom" })
+hl.animation({ leaf = "windowsOut",       enabled = true, speed = 3, bezier = "vert_accel", style = "slide bottom" })
+hl.animation({ leaf = "layers",           enabled = true, speed = 4, spring = "vert",       style = "slide" })
+hl.animation({ leaf = "fade",             enabled = true, speed = 3, bezier = "vert_fade" })
+hl.animation({ leaf = "border",           enabled = true, speed = 5, bezier = "vert_fade" })
+hl.animation({ leaf = "workspaces",       enabled = true, speed = 5, spring = "vert",       style = "slidevert" })
+hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 4, spring = "vert",       style = "slide" })

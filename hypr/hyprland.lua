@@ -1,7 +1,7 @@
 require("modules.autostart")
 require("modules.programs")
 require("modules.monitors")
-require("modules.animations.3")
+require("modules.animations.7")
 require("modules.binds")
 
 -------------------------------
@@ -12,7 +12,6 @@ require("modules.binds")
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
-
 
 -----------------------
 ----- PERMISSIONS -----
@@ -240,6 +239,13 @@ hl.window_rule({
 
     move  = "20 monitor_h-120",
     float = true,
+})
+
+hl.window_rule({
+    name     = "limit-floating-size",
+    match    = { float = true },
+    max_size = "(monitor_w*0.85) (monitor_h*0.80)",
+    center   = true,
 })
 
 -- For Noctalia Color templates

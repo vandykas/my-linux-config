@@ -53,6 +53,7 @@ hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = tr
 
 -- Custom Binds
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("noctalia msg session lock"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("noctalia msg panel-toggle wallpaper"))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(apps.browser))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(apps.menu))
 hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd("noctalia msg screenshot-region"))

@@ -1,0 +1,12 @@
+-- 5: Snappy (cepat, tanpa pantulan)
+hl.curve("snap",      { type = "spring", mass = 1, stiffness = 900, dampening = 60 })
+hl.curve("snap_fade", { type = "bezier", points = { {0.15, 0}, {0.1, 1} } })
+
+hl.animation({ leaf = "windows",          enabled = true, speed = 3,   spring = "snap" })
+hl.animation({ leaf = "windowsIn",        enabled = true, speed = 3,   spring = "snap",      style = "popin 95%" })
+hl.animation({ leaf = "windowsOut",       enabled = true, speed = 1.5, bezier = "snap_fade", style = "popin 95%" })
+hl.animation({ leaf = "layers",           enabled = true, speed = 2,   bezier = "snap_fade", style = "fade" })
+hl.animation({ leaf = "fade",             enabled = true, speed = 1.5, bezier = "snap_fade" })
+hl.animation({ leaf = "border",           enabled = true, speed = 2,   bezier = "snap_fade" })
+hl.animation({ leaf = "workspaces",       enabled = true, speed = 3,   spring = "snap",      style = "slidefade 15%" })
+hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 3,   spring = "snap",      style = "slidefadevert 15%" })

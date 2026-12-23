@@ -1,0 +1,197 @@
+[bar.default]
+background_opacity = 0.4999999888241291
+center = [ "date", "clock", "cat" ]
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "screenshot",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+font_family = "Adwaita Sans"
+font_scale = 0.8499999884516001
+margin_edge = 4
+padding = 16
+scale = 1.0500000081956387
+start = [ "launcher", "wallhaven", "wallpaper", "workspaces" ]
+thickness = 32
+widget_spacing = 20
+
+[dock]
+background_opacity = 0.7999999821186066
+
+[location]
+auto_locate = true
+
+[lockscreen]
+transition = [ "disc" ]
+transition_duration = 1000
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0001220703125
+    cy = 898.0000610351562
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 640.0
+    cy = 618.0
+    output = "eDP-1"
+    placement_height = 800.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugin_settings."noctalia/wallhaven"]
+download_dir = "/home/vandykas/Pictures/Wallpapers"
+
+[plugins]
+enabled = [ "noctalia/bongocat", "noctalia/wallhaven" ]
+
+[shell]
+avatar_path = "/home/vandykas/Pictures/Wallpapers/cg01_1.png"
+font_family = "Rubik"
+
+    [shell.launcher]
+    app_grid = true
+
+    [shell.panel]
+    transparency_mode = "glass"
+    wallpaper_show_names = false
+
+    [shell.screenshot]
+    confirm_region = true
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+custom_palette = "mbcc-loading-thedyingecho-01-ts"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "hyprland", "kitty", "luciole" ]
+
+[wallpaper]
+directory = "/home/vandykas/Pictures/Wallpapers"
+favorite = []
+transition = [ "disc" ]
+
+    [wallpaper.default]
+    path = "/home/vandykas/Pictures/Wallpapers/wallhaven-831rr2.jpg"
+
+    [wallpaper.last]
+    path = "/home/vandykas/Pictures/Wallpapers/wallhaven-831rr2.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/vandykas/Pictures/Wallpapers/wallhaven-831rr2.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/vandykas/Pictures/Wallpapers/wallhaven-831rr2.jpg"
+
+[widget.bluetooth]
+enabled = false
+
+[widget.brightness]
+enabled = false
+
+[widget.cat]
+audio_spectrum = true
+enabled = false
+tappy_mode = true
+type = "noctalia/bongocat:cat"
+
+[widget.clipboard]
+enabled = false
+
+[widget.date]
+format = "{:%A}"
+
+[widget.launcher]
+enabled = false
+
+[widget.media]
+enabled = false
+
+[widget.notifications]
+enabled = false
+
+[widget.screenshot]
+enabled = false
+
+[widget.session]
+enabled = false
+
+[widget.tray]
+enabled = false
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
+
+[widget.wallpaper]
+enabled = false
+
+[widget.workspaces]
+active_pill_size = 2.5
+labels_only_when_occupied = true

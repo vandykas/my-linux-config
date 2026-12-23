@@ -1,0 +1,13 @@
+-- 6: Cinematic (lembut dan lambat)
+hl.curve("cine_out",   { type = "bezier", points = { {0.16, 1}, {0.3, 1} } })
+hl.curve("cine_inout", { type = "bezier", points = { {0.65, 0}, {0.35, 1} } })
+
+hl.animation({ leaf = "windows",          enabled = true, speed = 7, bezier = "cine_out" })
+hl.animation({ leaf = "windowsIn",        enabled = true, speed = 8, bezier = "cine_out",   style = "popin 85%" })
+hl.animation({ leaf = "windowsOut",       enabled = true, speed = 6, bezier = "cine_inout", style = "popin 85%" })
+hl.animation({ leaf = "windowsMove",      enabled = true, speed = 6, bezier = "cine_inout" })
+hl.animation({ leaf = "layers",           enabled = true, speed = 6, bezier = "cine_out",   style = "popin 90%" })
+hl.animation({ leaf = "fade",             enabled = true, speed = 7, bezier = "cine_out" })
+hl.animation({ leaf = "border",           enabled = true, speed = 10, bezier = "cine_out" })
+hl.animation({ leaf = "workspaces",       enabled = true, speed = 8, bezier = "cine_inout", style = "fade" })
+hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 7, bezier = "cine_out",   style = "slidefadevert 20%" })
